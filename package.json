@@ -1,0 +1,13 @@
+{
+  "name": "pineboard-smart-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pineboard — Smart Task Management System (MERN Stack MCA Academic Project)",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed"
+  }
+}
